@@ -23,6 +23,7 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 183 | Customers Who Never Order | Basics | Easy | [SQL](basics/183_customers_who_never_orders.sql) |
 | 196 | Delete Duplicate Emails | Basics | Easy | [SQL](basics/196_delete_duplicate_emails.sql) |
 | 197 | Rising Temperature | Joins | Easy | [SQL](joins/197_rising_temperature.sql) |
+| 1789 | Primary Department for Each Employee | Aggregation, CTE | Easy | [SQL](aggregation/1789_primary_department_for_each_employee.sql) |
 
 
 ## Sample database
