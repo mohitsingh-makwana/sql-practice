@@ -25,6 +25,8 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 197 | Rising Temperature | Joins | Easy | [SQL](joins/197_rising_temperature.sql) |
 | 1789 | Primary Department for Each Employee | Aggregation, CTE | Easy | [SQL](aggregation/1789_primary_department_for_each_employee.sql) |
 | 619 | Biggest Single Number | Subqueries | Easy | [SQL](subqueries/619_biggest_single_number.sql) |
+| 1587 | Bank Account Summary | Joins | Easy | [SQL](joins/1587_bank_account_summary.sql) |
+
 
 
 ## Sample database

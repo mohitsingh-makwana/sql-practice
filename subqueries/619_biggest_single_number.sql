@@ -2,7 +2,7 @@
 -- Platform: LeetCode #183
 -- Link: https://leetcode.com/problems/customers-who-never-order/
 -- Difficulty: Easy
--- Topic: Aggregate function
+-- Topic: Subqueries, Aggregate 
 --
 -- Approach: group the table according to the numbers and select whose count is 1,
 -- and then select maximum number from it.
