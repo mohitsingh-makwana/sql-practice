@@ -27,7 +27,7 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 619 | Biggest Single Number | Subqueries | Easy | [SQL](subqueries/619_biggest_single_number.sql) |
 | 1587 | Bank Account Summary | Joins | Easy | [SQL](joins/1587_bank_account_summary.sql) |
 | 1084 | Sales Analysis III | Joins | Easy | [SQL](joins/1084_sales_analysis_III.sql) |
-
+| 1873 | Calculate Special Bonus | Basics | Easy | [SQL](basics/1873_calculate_special_bonus.sql) |
 
 
 ## Sample database
