@@ -28,6 +28,7 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 1587 | Bank Account Summary | Joins | Easy | [SQL](joins/1587_bank_account_summary.sql) |
 | 1084 | Sales Analysis III | Joins | Easy | [SQL](joins/1084_sales_analysis_III.sql) |
 | 1873 | Calculate Special Bonus | Basics | Easy | [SQL](basics/1873_calculate_special_bonus.sql) |
+| 1890 | The Latest Login in 2020 | Subqueries & Aggregate | Easy | [SQL](basics/1890_the_latest_login_in_2020.sql) |
 
 
 ## Sample database
