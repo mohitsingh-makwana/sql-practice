@@ -5,8 +5,8 @@
 -- Topic: Windows Function & Join
 --
 -- Approach: Use Dense_Rank() windows function to rank the salaries in descending 
--- order by partitioning based on departmentId and then join with department table to 
--- select the department name in ans.
+-- order by partitioning based on departmentId and select rows whose rank is equal 
+-- to 1 and then join with department table to select the department name in ans.
 
 
 WITH cte AS(
