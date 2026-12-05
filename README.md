@@ -32,8 +32,9 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 184| Department Highest Salary | Windows Function | Medium | [SQL](windows-functions/184_department_highest_salary.sql) |
 | 185| Department top three Salaries | Windows Function | Hard |[SQL](windows-functions/185_department_top_three_salaries.sql) |
 | 550 | Game Play Analysis IV | Joins & CTE | Meidum |[SQL](joins/550_game_play_analysis_IV.sql) |
-| 570 | Managers with at Least 5 Direct Reports | Self Join |Medium | [SQL](joins/570_managers_with_at _least _5_direct_reports.sql) |
+| 570 | Managers with at Least 5 Direct Reports | Self Join|Medium | [SQL](joins/570_managers_with_at _least _5_direct_reports.sql) |
 | 585| Investments in 2016 | Joins & Cte | Medium | [SQL](joins/585_investments_in_2016.sql) |
+| 608 | Tree Node | Cte | Medium | [SQL](joins/608_tree_node.sql) |
 
 
 
