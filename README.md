@@ -35,6 +35,7 @@ My SQL practice using MySQL. I solve problems from LeetCode and other platforms,
 | 570 | Managers with at Least 5 Direct Reports | Self Join | Medium |[SQL](joins/570_managers_with_at _least _5_direct_reports.sql) |
 | 585| Investments in 2016 | Joins & Cte | Medium | [SQL](joins/585_investments_in_2016.sql) |
 | 608 | Tree Node | Cte | Medium | [SQL](basics/608_tree_node.sql) |
+| 1158 | Market Analysis I | Cte & JOINS | Medium | [SQL](joins/1158_market_analysis_i.sql) |
 
 
 

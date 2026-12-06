@@ -2,7 +2,7 @@
 -- Platform: LeetCode #570
 -- Link: https://leetcode.com/problems/managers-with-at-least-5-direct-reports/
 -- Difficulty: Medium
--- Topic: Windows Self Join
+-- Topic: Self Join
 --
 -- Approach: use self join to join the employee table on id with manager_id
 -- and group based on distinct id of employees table and select name whose 
